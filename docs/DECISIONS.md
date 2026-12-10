@@ -73,4 +73,4 @@ Animal Crossing: New Horizons 3.0.3 (Switch 1, com 3 DLC do cartão) fechava log
 
 Correção (`third_party/kaihen-standin/standin/source/standin.c`): o stand-in responde ele mesmo a esse pedido e serve o save do dispositivo de `lfs-save/device` no cartão, como já serve os saves de conta. O nome `device` não colide com as pastas de usuário (32 dígitos hexadecimais), e o save fica junto dos outros saves do jogo, que o N Launcher sempre preserva. O save do dispositivo de outro programa recebe "não existe", como o save de conta. Coberto em `tests/test_standin.c`.
 
-Validação no console: pendente.
+Validação no console (Switch 2, FW 23.0.1, kaiHEN 20261201.1, Civ VII como doador): Animal Crossing: New Horizons 3.0.3 inicia e entra no jogo. O conteúdo do save do dispositivo e a continuidade entre execuções não foram verificados separadamente.
